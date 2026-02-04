@@ -1,0 +1,23 @@
+ Story: Der Produktionsboom
+Der Weihnachtsmann stürmt in die Werkstatt, schwingt eine lange Pergamentrolle und ruft: "ES REICHT NICHT! Wir haben nur 3 Elfen programmiert, aber ich brauche HUNDERTE! Und ich muss sie ALLE gleichzeitig verwalten können! Außerdem brauche ich Berichte: Wer ist am produktivsten? Wer braucht Hilfe? Wie viele Geschenke wurden insgesamt produziert?"
+Flöckchen seufzt: "Mit unserem aktuellen Code müssten wir für 100 Elfen 100 separate Variablen anlegen und jede einzeln verwalten... das ist unmöglich!"
+Eure neue Herausforderung: Lernt, wie man mit Listen (ArrayList) und Schleifen beliebig viele Elfen effizient verwaltet!
+
+🔨 Aufgabe 8: Die Elfen-Verwaltung (ArrayList erstellen)
+Aufgabenstellung:
+Erstellt in eurer Produktionsverwaltung-Klasse (mit main-Methode):
+
+Schritt 1: Elfen-Team aufbauen (Elfen zur Liste hinzufügen)
+
+🔨 Aufgabe 9: Alle Elfen arbeiten lassen
+📖 Szenario:
+
+Der Weihnachtsmann ruft: "SCHICHTBEGINN! Alle Elfen sollen jetzt 4 Stunden arbeiten!"
+Aufgabenstellung:
+Erstellt eine Methode schichtStarten, die ALLE Elfen gleichzeitig arbeiten lässt:
+
+🔨 Aufgabe 10: Team-Bericht erstellen (Aggregation mit Schleifen)
+📖 Szenario:
+Der Weihnachtsmann fragt: "Wie produktiv ist mein Team? Wer ist der beste Elf? Wie viele Geschenke haben wir INSGESAMT?"
+Aufgabenstellung:
+Erstellt eine Methode erstelleTeamBericht, die Statistiken sammelt:

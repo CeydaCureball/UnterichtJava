@@ -1,0 +1,26 @@
+🎁 Bonusaufgaben (Optional)
+Für schnelle Elfen, die mehr wollen:
+Geschenk-Typen: Erweitert die Elf-Klasse um Spezialisierung (String spezialisierung: "Autos", "Puppen", "Bücher")
+Effizienz-Bonus: Elfen mit >50 produzierten Geschenken erhalten 10% Produktivitäts-Boost
+Schicht-System: Fügt eine Methode arbeiteSchicht() hinzu, die automatisch 8 Stunden produziert und prüft, ob der Elf eine Pause braucht (nach 3 Schichten)
+
+🎁 Erweiterte Bonusaufgaben & Szenarien
+
+🌟 Bonus-Level 1: Die Elfen-Müdigkeit (Zustandsverwaltung)
+📖 Szenario:
+Nach drei Tagen Dauerbetrieb bemerkt ihr, dass Elfen immer langsamer werden. Flöckchen gähnt ständig, Zipfel ist eingeschlafen und Glitzer murmelt wirres Zeug über "fliegende Geschenke". Der Weihnachtsmann erklärt: "Elfen haben eine Energieleiste! Wenn sie zu müde sind, sinkt ihre Produktivität drastisch. Sie brauchen Pausen und Kekse!"
+
+🎯 Warum sinnvoll?
+Zustandsverwaltung: Objekte haben nicht nur Daten, sondern auch Zustände, die ihr Verhalten beeinflussen
+Validierung in Methoden: produzieren() muss prüfen, ob der Elf überhaupt arbeiten kann
+Reale Software: Systeme müssen Ressourcen-Limits berücksichtigen (CPU-Last, Speicher, API-Rate-Limits)
+
+💻 Aufgabe:
+Fügt zur Elf-Klasse hinzu:
+private int energie (0-100, startet bei 100)
+Bei produzieren(): -10 Energie pro Stunde
+Bei Energie < 20: Produktivität halbiert, Warnung: "⚠️ [Name] ist erschöpft!"
+Bei Energie ≤ 0: Produktion verweigert: "😴 [Name] ist zu müde zum Arbeiten!"
+Methode pauseMachen(): +30 Energie, aber max. 100
+Methode kekseEssen(): +50 Energie, aber max. 100
+Easter Egg: Bei Energie = 0 und erneutem Produktionsversuch: "💤 [Name] ist eingeschlafen und schnarcht... ZZZZZZ"

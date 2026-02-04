@@ -1,0 +1,19 @@
+🎄 Bonus-Level 2: Elfen-Hierarchie (Führungsrollen)
+📖 Szenario:
+Die Werkstatt wächst! Der Weihnachtsmann ernennt Oberelfen, die Teams leiten. Flöckchen wird Teamleiter von 5 Junior-Elfen. Oberelfen produzieren nicht mehr selbst, sondern koordinieren und motivieren ihr Team. Ihre Produktivität = Summe der Team-Produktivität!
+🎯 Warum sinnvoll?
+Objektbeziehungen: Ein Objekt referenziert andere Objekte (Komposition)
+Delegation: Methoden rufen Methoden anderer Objekte auf
+Aggregation vs. Komposition: Vorbereitung auf komplexere OOP-Konzepte
+Management-Logik: Team-Performance, Hierarchien in Software abbilden
+💻 Aufgabe:
+Erstellt eine Klasse Oberelf (oder erweitert Elf):
+private Elf[] team (Array oder Liste von Elfen)
+Methode teamHinzufuegen(Elf elf)
+Methode teamProduzieren(int stunden):
+Ruft produzieren(stunden) für ALLE Team-Mitglieder auf
+Gibt Zusammenfassung: "Team von [Oberelf-Name] hat [X] Geschenke produziert!"
+Methode motivieren():
++1.5 Produktivität für alle Team-Mitglieder für die nächste Produktion
+Ausgabe: "🎉 [Oberelf-Name] motiviert das Team! +50% Produktivität!"
+Herausforderung: Oberelfen können selbst müde werden, wenn ihr Team zu viel arbeitet!

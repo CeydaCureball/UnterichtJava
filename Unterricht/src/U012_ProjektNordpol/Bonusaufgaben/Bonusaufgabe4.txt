@@ -1,0 +1,21 @@
+ Bonus-Level 4: Der Grinch kehrt zurück (Advanced Sabotage)
+📖 Szenario:
+Der Grinch gibt nicht auf! Diesmal versucht er, sich als Elf zu tarnen: Elf grinch = new Elf("Definitiv-Nicht-Der-Grinch", 1.0). Er sabotiert subtil: produziert absichtlich langsam, verbreitet schlechte Qualität und versucht, andere Elfen zu "infizieren". Der Weihnachtsmann braucht ein Sicherheitssystem!
+🎯 Warum sinnvoll?
+Defensive Programmierung: Eingaben validieren, Anomalien erkennen
+Monitoring & Logging: Verdächtige Aktivitäten tracken
+Security-Thinking: Software gegen Missbrauch absichern
+Edge Cases: Extremwerte und unerwartetes Verhalten behandeln
+💻 Aufgabe:
+Fügt zur Elf-Klasse hinzu:
+private boolean istVerdaechtig (Flag)
+private int sabotageVersuche (Zähler)
+In setProduktivitaet():
+Bei < 0.5: sabotageVersuche++
+Bei ≥ 3 Versuchen: istVerdaechtig = true, Ausgabe: "🚨 SICHERHEITSALARM! [Name] verhält sich verdächtig!"
+In produzieren():
+Bei istVerdaechtig = true: Produktion blockiert, Ausgabe: "🔒 [Name] wurde vom Sicherheitsdienst gesperrt!"
+Methode sicherheitsueberpruefung():
+Prüft: Produktivität < 0.5 ODER Qualität < 3.0 ODER Energie immer bei 100 (keine Arbeit?)
+Ausgabe: "✅ [Name] ist vertrauenswürdig" oder "❌ [Name] steht unter Beobachtung"
+Plot-Twist: Der echte Grinch hat einen speziellen Namen-Trigger: Namen mit "Grinch", "Saboteur" oder "Böse" werden automatisch verdächtig!

@@ -1,0 +1,24 @@
+🎅 Bonus-Level 3: Der Weihnachtsmann-Inspektor (Qualitätskontrolle)
+📖 Szenario:
+
+Der Weihnachtsmann inspiziert die Werkstatt und ist entsetzt: "Diese Puppe hat nur ein Auge! Dieses Auto hat keine Räder! WER hat das produziert?!" Er führt ein Qualitätskontroll-System ein: Jedes Geschenk wird bewertet (1-10 Sterne). Elfen mit schlechter Qualität müssen zur Nachschulung!
+
+🎯 Warum sinnvoll?
+Berechnete Eigenschaften: Durchschnittswerte aus gespeicherten Daten
+Bedingte Logik in Methoden: Verhalten ändert sich basierend auf Zustand
+Business Logic: Realistische Anforderungen wie KPIs, Bewertungssysteme
+Arrays/Listen (leichte Einführung): Könnte Bewertungen speichern (fortgeschritten)
+
+💻 Aufgabe:
+Fügt zur Elf-Klasse hinzu:
+private int qualitaetspunkte (Summe aller Bewertungen)
+private int bewertetGeschenke (Anzahl bewerteter Geschenke)
+Methode bewerten(int sterne):
+Akzeptiert nur 1-10
+Addiert zu qualitaetspunkte
+Erhöht bewertetGeschenke
+Methode gibDurchschnittsqualitaet():
+Gibt double zurück: qualitaetspunkte / bewertetGeschenke
+Bei < 5.0: Ausgabe "⚠️ [Name] braucht Nachschulung!"
+Bei ≥ 9.0: Ausgabe "⭐ [Name] ist ein Meister-Elf!"
+Twist: Müde Elfen (Energie < 30) produzieren automatisch schlechtere Qualität (Zufallsbewertung 1-5 statt 1-10)!

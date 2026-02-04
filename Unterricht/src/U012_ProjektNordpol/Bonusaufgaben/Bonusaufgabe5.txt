@@ -1,0 +1,25 @@
+ Bonus-Level 5: Elfen-Achievements (Gamification)
+📖 Szenario:
+Um die Motivation zu steigern, führt der Weihnachtsmann ein Achievement-System ein! Elfen können Abzeichen verdienen: 🥉 "Erste 100 Geschenke", 🥈 "Perfektionist (10× Qualität 10)", 🥇 "Marathon-Elf (50 Stunden ohne Pause)".
+🎯 Warum sinnvoll?
+Event-System: Objekte reagieren auf Ereignisse
+Zustandsübergänge: Achievements schalten sich frei
+Collection Management: Liste von freigeschalteten Achievements
+Milestone-Tracking: Fortschritts-Überwachung
+💻 Aufgabe:
+Erstellt Enum Achievement:
+
+java
+NEULING, FLEISSIG, PERFEKTIONIST, MARATHONELF,  TEAMPLAYER, QUALITAETSMEISTER, UNKAPUTTBAR
+Fügt zur Elf-Klasse hinzu:
+private ArrayList<Achievement> achievements (verdiente Abzeichen)
+Methode pruefeAchievements():
+Prüft nach jeder Produktion/Pause/etc.
+Bei Meilenstein: Achievement hinzufügen, Ausgabe: "🏆 [Name] hat Achievement freigeschaltet: [Achievement]!"
+Methode gibAchievements(): Zeigt alle verdienten Abzeichen
+Achievement-Beispiele:
+NEULING: Erste Produktion
+FLEISSIG: 100 Geschenke produziert
+PERFEKTIONIST: 10× Qualität 10
+MARATHONELF: 50 Stunden ohne Pause
+QUALITAETSMEISTER: Ø-Qualität ≥ 9.0 über 50 Geschenke
