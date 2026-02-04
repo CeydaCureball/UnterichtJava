@@ -3,6 +3,7 @@ package U018_TicTacToe;
 public class Board {
     private int boardSize;
     private String[][] board;
+    private final String EMPTY = " ";
 
     public Board(int boardSize) {
 
@@ -20,7 +21,7 @@ public class Board {
         for (int row = 0; row < boardSize; row++) {
             // zweite Schleife ist für die Spalten in der jeweiligen Reihe
             for (int col = 0; col < boardSize; col++) {
-                board[row][col] = "  ";
+                board[row][col] = EMPTY;
             }
         }
     }
@@ -46,7 +47,7 @@ public class Board {
     public boolean checkDraw() {
         for (int row = 0; row < boardSize; row++) {
             for (int col = 0; col < boardSize; col++) {
-                if (board[row][col].equals("  ")) return false;
+                if (board[row][col].equals(EMPTY)) return false;
             }
         }
         return true;
@@ -55,6 +56,42 @@ public class Board {
     // TODO check if the player won
     // nimm dir das Miro zur Hand, welche Gewinnmöglichkeiten es gibt
     public boolean checkWin(String playerSymbol) {
+
+        // Rows
+        for (int i = 0; i < boardSize; i++)
+            if (board[i][0] == playerSymbol && board[i][1] == playerSymbol && board[i][2] == playerSymbol)
+                return true;
+
+        // Colums
+        for (int i = 0; i < boardSize; i++)
+            if (board[0][i] == playerSymbol && board[1][i] == playerSymbol && board[2][i] == playerSymbol)
+                return true;
+
+        // Cross
+        if (board[0][0] == playerSymbol && board[1][1] == playerSymbol && board[2][2] == playerSymbol)
+            return true;
+
+        if (board[0][2] == playerSymbol && board[1][1] == playerSymbol && board[2][0] == playerSymbol)
+            return true;
+
         return false;
     }
+
+    public boolean placeMove(int row, int col, String symbol) {
+        if (board[row][col] == EMPTY) {
+            board[row][col] = symbol;
+            return true;
+        }
+        return false;
+    }
+
+    public boolean isFull() {
+        for (String[] row : board) {
+            for (String cell : row) {
+                if (cell == EMPTY) return false;
+            }
+        }
+        return true;
+    }
+
 }

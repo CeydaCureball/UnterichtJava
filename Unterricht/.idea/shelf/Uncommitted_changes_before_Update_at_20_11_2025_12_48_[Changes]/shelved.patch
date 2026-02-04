@@ -1,0 +1,17 @@
+Index: src/Datentypen.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>public class Datentypen {\r\n\r\n    public static void main(String[] args)\r\n    {\r\n\r\n        // ein int ist eine Ganzzahl\r\n        int age = 36;\r\n\r\n        // ein double ist eine Kommazahl\r\n        double height = 1.73;\r\n\r\n        // ein char ist ein Zeichen\r\n        char gender = 'M';\r\n\r\n        // ein String ist eine Zeichenkette\r\n        String name = \"Ben\";\r\n\r\n        // Ausgabe der Variablen in der Konsole\r\n        System.out.println(name);\r\n        System.out.println(age);\r\n        System.out.println(height);\r\n        System.out.println(gender);\r\n\r\n        System.out.println(\"-----------------------------\");\r\n\r\n        age = 34;\r\n        height = 1.78;\r\n        gender = 'M';\r\n        name = \"Sebastian\";\r\n\r\n        System.out.println(name);\r\n        System.out.println(age);\r\n        System.out.println(height);\r\n        System.out.println(gender);\r\n        String adress = \"Brahmsstr 58b\";\r\n        System.out.println(adress);\r\n    }\r\n\r\n}\r\n
+===================================================================
+diff --git a/src/Datentypen.java b/src/Datentypen.java
+--- a/src/Datentypen.java	(revision cc5488b2fc26ce79afa0c8db1bb46c67d9553678)
++++ b/src/Datentypen.java	(date 1763639299868)
+@@ -1,7 +1,6 @@
+ public class Datentypen {
+ 
+-    public static void main(String[] args)
+-    {
++    public static void main(String[] args) {
+ 
+         // ein int ist eine Ganzzahl
+         int age = 36;

@@ -34,7 +34,8 @@ public class Datentypen {
         System.out.println(age);
         System.out.println(height);
         System.out.println(gender);
-
+        String adress = "Brahmsstr 58b";
+        System.out.println(adress);
     }
 
 }
