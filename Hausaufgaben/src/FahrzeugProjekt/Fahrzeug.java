@@ -18,6 +18,14 @@ public  class Fahrzeug {
         this.maxSpeed = maxSpeed;
     }
 
+    public Fahrzeug() {
+
+    }
+
+    public void zeigeInfos() {
+        System.out.println("Fahrzeug-Typ: " + fahrzeugTyp + " | Farbe: " + farbe + " | Leistung: " + leistung);
+    }
+
     // Methoden
     public void bremsen() {
 
@@ -29,5 +37,9 @@ public  class Fahrzeug {
 
     public void steuerung() {
 
+    }
+
+    public void starten() {
+        System.out.println("Fahrzeug startet...");
     }
 }

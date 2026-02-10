@@ -11,7 +11,11 @@ public class Motorrad extends Fahrzeug {
         this.hatBeiwagen = hatBeiwagen;
     }
 
-
+    @Override
+    public void zeigeInfos() {
+        super.zeigeInfos();
+        System.out.println("-> Spezifisch: Hat Beiwagen: " + hatBeiwagen);
+    }
     public void wheelieMachen() {
     }
 
