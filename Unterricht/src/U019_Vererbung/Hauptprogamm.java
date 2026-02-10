@@ -43,12 +43,12 @@ class Hauptprogramm {
         System.out.println("--- Zoo Konzert ---");
         for (Tier t : tierZoo) {
 
-            if (t instanceof Hund) {
-                Hund h1 = (Hund) t;
+            if (t instanceof Hund) { // ich kann hier abfragen ob das tier vom typ Hund ist.
+                Hund h1 = (Hund) t;  // verhindert ClassCastException
                 h1.tuwasHund();
             }
 
-            if (t instanceof Katze) { // verhindert ClassCastException
+            if (t instanceof Katze) {
                 Katze k1 = (Katze) t;
                 k1.tuwasKatze();
             }
