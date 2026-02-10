@@ -1,21 +1,27 @@
 package U019_Vererbung;
 
-public class Tier {
+// Oberklasse
+class Tier {
     String name;
-    int alter; // ganze jahre
+    int alter;
     float gewicht;
 
-    public void gibtLaut(){
-        System.out.println("Das Tier macht einen Laut");
+    void machLaut() {
+        System.out.println("Das Tier macht ein allgemeines Geräusch.");
     }
+    Tier(){
 
-    public void bewegung(){
-        System.out.println("Das Tier bewegt sich!");
     }
-
-    Tier(String n, int a, float gewicht){
+    Tier(String n, int a, float gew){ // Konstruktor überladung ist hier notwendig für das Zoo Beispiel mit dem Löwe und der ente
         this.name = n;
         this.alter = a;
-        this.gewicht = gewicht;
+        this.gewicht = gew;
     }
 }
+
+
+
+
+
+
+
